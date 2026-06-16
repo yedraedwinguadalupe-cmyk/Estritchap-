@@ -1,2 +1,2 @@
 # Estritchap-
-Quiero ganar tokones con pintos
+Quiero ganar tokones con puntos
